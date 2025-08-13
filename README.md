@@ -2,6 +2,9 @@
 
 一个简单易用的投资仓位管理计算工具，帮助您合理分配投资资金和制定分批投资策略。
 
+## 截图
+<img width="900" height="1092" alt="image" src="https://github.com/user-attachments/assets/fdd0089a-b1c0-4ecb-8ac5-0a190dc119e8" />
+
 ## 功能特点
 
 - 📊 **资金计算**：输入总资金，选择仓位比例（10%-100%），自动计算本次投资金额
